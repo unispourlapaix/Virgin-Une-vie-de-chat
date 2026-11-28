@@ -62,3 +62,9 @@ Pistes fournies par le créateur du jeu, extraites des vidéos locales en AAC/M4
 ## Icônes web et application
 
 Le chaton orange et blanc possède une icône pixel art originale, disponible en SVG et PNG de 16 à 1024 pixels. Le favicon ICO inclut six résolutions. Les liens web, l’icône Apple 180 px et le manifeste avec icônes Android 192/512 px et maskable sont intégrés dans index.html. Les exports sont dans assets/icons/.
+
+## Sept langues
+
+Français, anglais, espagnol, allemand, italien, portugais et japonais. Le choix est disponible à l’accueil et dans Menu → Réglages, et reste mémorisé. Les menus, objectifs, noms et indices des objets, dialogues, messages et textes dessinés dans les niveaux utilisent le même catalogue local. Les traductions sont embarquées dans le HTML autonome et fonctionnent sans service externe pendant la partie.
+
+Les catalogues sources sont dans locales/*.json. Le script work/build-i18n-runtime.cjs du projet de développement génère i18n.js avant la création du HTML autonome. Les noms du jeu, des personnages et des chansons restent leurs titres officiels.

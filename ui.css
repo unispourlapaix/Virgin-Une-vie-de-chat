@@ -64,3 +64,5 @@ header>div>small{display:block;font:8px/1.2 monospace;letter-spacing:1px;color:#
 .sewer-rat-reveal{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;clip-path:ellipse(14.84% 10.16% at 50.78% 40.36%);opacity:0;pointer-events:none}.sewer-effects.flooded .sewer-rat-reveal{display:none}
 
 .garage-world #sewer-flood-art{display:none}.garage-world .sewer-effects.flooded #sewer-flood-art{display:block}
+
+.game-language-setting{display:grid;gap:5px;padding:7px 0;color:#eed2a6;font:12px/1.4 monospace}.game-language-setting select{width:100%;min-width:0;min-height:38px;padding:6px;background:#292832;color:#f0dfbe;font:12px monospace;border:1px solid #a98051;border-radius:0}[lang="ja"] .garage-current-object h2,[lang="ja"] .menu-help{font-family:"Yu Gothic",Meiryo,sans-serif}.garage-current-object h2,.garage-toolbar p,.garage-item{overflow-wrap:anywhere}
