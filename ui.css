@@ -66,3 +66,5 @@ header>div>small{display:block;font:8px/1.2 monospace;letter-spacing:1px;color:#
 .garage-world #sewer-flood-art{display:none}.garage-world .sewer-effects.flooded #sewer-flood-art{display:block}
 
 .game-language-setting{display:grid;gap:5px;padding:7px 0;color:#eed2a6;font:12px/1.4 monospace}.game-language-setting select{width:100%;min-width:0;min-height:38px;padding:6px;background:#292832;color:#f0dfbe;font:12px monospace;border:1px solid #a98051;border-radius:0}[lang="ja"] .garage-current-object h2,[lang="ja"] .menu-help{font-family:"Yu Gothic",Meiryo,sans-serif}.garage-current-object h2,.garage-toolbar p,.garage-item{overflow-wrap:anywhere}
+
+#garage-next-night,#garage-next-sewers,#garage-next-christmas,#garage-next-rooftops,#garage-next-pigeons{display:none!important}#garage-continue,#next-level{background-color:#7a5c3c;color:#fff1ce}#end .card>button,#garage-complete>div>button{margin-top:6px}
