@@ -1,11 +1,11 @@
-// Continuous playlist: finish each song before advancing, including entry into chapter XII.
+// Continuous playlist: finish each song before advancing, including entry into the final chapter.
 const GameMusic=(()=>{
 const tracks={intro:{title:'Chatoiement de la vie',src:'assets/music/chatoiement-de-la-vie.m4a'},street:{title:'La pâtée, la pâtée !',src:'assets/music/la-patee.m4a'},home:{title:'Joyeux anniversaire !',src:'assets/music/joyeux-anniversaire.m4a'}},playlist=['intro','street'];
 const player=new Audio(),volume=.30;player.preload='none';player.loop=false;player.volume=volume;
 let enabled=true,unlocked=false,current=null,pending=false,blocked=false,epoch=0,focused=true,index=0,fade=null,waitingHome=false;
 try{enabled=window.localStorage.getItem('virgin-music-enabled')!=='false'}catch{}
 const button=document.getElementById('music-toggle');
-function group(){return typeof Garage!=='undefined'&&Garage.active&&Garage.inspect().chapter===12?'home':'playlist'}
+function group(){let last=typeof Adventure!=='undefined'?Adventure.levelCount:13;return typeof Garage!=='undefined'&&Garage.active&&Garage.inspect().chapter===last?'home':'playlist'}
 function suspended(){return !focused||!!document.hidden}
 function label(){if(!button)return;button.textContent='Musique : '+(!enabled?'désactivée':blocked?'toucher pour écouter':'activée');button.setAttribute('aria-pressed',String(enabled));button.title=(current?tracks[current].title:'Playlist en boucle')+(waitingHome?' · Joyeux anniversaire ! après cette chanson':'')}
 function switchTo(key){epoch++;player.pause();pending=false;blocked=false;current=key;fade=null;player.volume=volume;player.loop=key==='home';player.src=tracks[key].src;player.currentTime=0;label()}

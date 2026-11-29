@@ -8,7 +8,7 @@ Une aventure de chat en pixel art et manga, jouable dans le navigateur sur mobil
 
 Un seul départ : **L’aventure commence**. Réussissez chaque niveau pour débloquer le suivant. Les niveaux débloqués restent rejouables dans le menu.
 
-## Les douze niveaux
+## Les treize niveaux
 
 1. **La rue** : guider Virgin en cliquant sur les objets, trouver eau, nourriture et abri.
 2. **L’autoroute folle** : survivre au rêve et esquiver une circulation de plus en plus absurde.
@@ -27,6 +27,8 @@ Un seul départ : **L’aventure commence**. Réussissez chaque niveau pour déb
 11. **Le rêve des pigeons** : une armée de pigeons poursuit Virgin dans une rue de jour et vise sa tête. Cliquez les objets et les abris pour esquiver les fientes, boire aux fontaines au lion, manger et rejoindre l’auvent. Trois vies, attaques annoncées et trophée kiwi. Soleil, nuages animés, colline de la Bastille et bulles du téléphérique en arrière-plan ; voitures électriques colorées dans la rue. Les objets affichent une aide au survol ou au toucher, en français ou en anglais selon la langue choisie à l’accueil.
 
 12. **Une maison pour Virgin** : Virgin a trouvé une famille et dort sur le divan d’un salon moderne de chalet. Cheminée, arbre à chat de 1,80 m, doudou chenille et gamelles. Retrouvez 12 accessoires modernes et 12 représentations de chats dans les photos, jouets, broderies et motifs décoratifs. Sans chrono. Trophée pastèque.
+
+13. **Le rêve de neige** : patinoire de Noël, soleil et Alpes enneigées, immeubles couverts de neige et gros flocons étoilés. Virgin glisse au milieu ; le chien, le chat et le pigeon partagent une luge. Retrouvez 13 objets de montagne et 13 chats dissimulés sous plusieurs formes. Sans chrono. Trophée myrtille.
 
 Chaque réussite rapporte un trophée fruit pixelisé ; le niveau 7 donne une banane et le niveau 8 une grappe de raisin et le niveau 9 une pêche. Le niveau 10 offre un citron, le niveau 11 un kiwi et le niveau 12 une pastèque. Le trophée spécial **Shinobi** récompense la victoire face à Oscar ninja au niveau 9. Scores, records et niveaux débloqués sont enregistrés localement dans le navigateur.
 
@@ -53,9 +55,9 @@ Le décor de Grenoble représente les montagnes, la Bastille et le téléphériq
 
 ## Chansons intégrées
 
-À l’accueil et sur les niveaux 1 à 11, une playlist continue alterne **Chatoiement de la vie** et **La pâtée, la pâtée !**, puis recommence. Les chansons vont jusqu’à leur fin, sans repartir de zéro lors des changements de niveau, de l’ouverture des menus ou des pauses du jeu.
+À l’accueil et sur les niveaux 1 à 12, une playlist continue alterne **Chatoiement de la vie** et **La pâtée, la pâtée !**, puis recommence. Les chansons vont jusqu’à leur fin, sans repartir de zéro lors des changements de niveau, de l’ouverture des menus ou des pauses du jeu.
 
-**Joyeux anniversaire !** est réservé au niveau 12 : la chanson en cours se termine avant de lui laisser place, puis l’anniversaire se répète. Si le joueur quitte le niveau 12 pour en rejouer un autre, un court fondu ramène la playlist générale.
+**Joyeux anniversaire !** est réservé au dernier niveau (13) : la chanson en cours se termine avant de lui laisser place, puis l’anniversaire se répète. Si le joueur quitte le niveau 13 pour en rejouer un autre, un court fondu ramène la playlist générale.
 
 Pistes fournies par le créateur du jeu, extraites des vidéos locales en AAC/M4A à 128 kbit/s. Un seul lecteur évite toute superposition. Son et Musique peuvent être coupés dans les réglages ; le passage en arrière-plan suspend la lecture sans perdre sa position.
 
@@ -73,4 +75,4 @@ Les favicons, le SVG et les PNG standards ont un fond transparent. Les exports A
 
 ## Écrans de fin
 
-Les douze niveaux partagent les mêmes commandes de résultat. Après une réussite : Niveau suivant (numéro et titre), Rejouer et Accueil. Après un échec : Rejouer et Accueil, sans accès anticipé au niveau suivant. Après le niveau 12 : Rejouer et Accueil. Ces commandes sont traduites dans les sept langues.
+Les niveaux partagent les mêmes commandes de résultat. Après une réussite : Niveau suivant (numéro et titre), Rejouer et Accueil. Après un échec : Rejouer et Accueil, sans accès anticipé au niveau suivant. Après le niveau 13 : Rejouer et Accueil. Ces commandes sont traduites dans les sept langues.
