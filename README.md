@@ -76,3 +76,9 @@ Les favicons, le SVG et les PNG standards ont un fond transparent. Les exports A
 ## Écrans de fin
 
 Les niveaux partagent les mêmes commandes de résultat. Après une réussite : Niveau suivant (numéro et titre), Rejouer et Accueil. Après un échec : Rejouer et Accueil, sans accès anticipé au niveau suivant. Après le niveau 13 : Rejouer et Accueil. Ces commandes sont traduites dans les sept langues.
+
+## Sagesse des trophées
+
+Chacun des 13 fruits gagnés présente une courte pensée originale inspirée du livre biblique des Proverbes, avec sa référence et un lien vers le chapitre sur AELF. Il s’agit d’adaptations, et non de citations littérales. Elles apparaissent à la victoire et restent consultables dans Menu → Trophées, en ouvrant « Lire la sagesse ». Les fruits encore verrouillés ne dévoilent pas leur pensée.
+
+Références, dans l’ordre des niveaux : Proverbes 3:5, 3:6, 4:18, 4:23, 12:25, 15:1, 24:16, 17:17, 16:3, 16:24, 17:22, 23:18 et 24:14. Les pensées et leurs libellés sont disponibles dans les sept langues. Les scores et la progression restent inchangés.
