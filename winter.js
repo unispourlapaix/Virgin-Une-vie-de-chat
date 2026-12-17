@@ -250,8 +250,8 @@ const items=[
   "ry": 0.022
  }
 ],friends=[{x:.487,y:.407},{x:.8,y:.358},{x:.765,y:.391},{x:.715,y:.404}];
-const config={id:'winter',chapter:13,title:"Le rêve de neige",resultTitle:"Un Noël à petites pattes.",image:'assets/winter-manga.png',alt:"Patinoire de Noël devant des immeubles enneigés, Alpes et soleil, Virgin glissant et amis en luge, treize objets de montagne et treize chats cachés.",items,cats,welcome:"Virgin rêve d’une patinoire de Noël. Retrouve 13 objets de montagne et 13 chats cachés. Virgin et les amis sur la luge ne comptent pas.",ending:"Les 13 chats cachés et les objets sont retrouvés. Après ce doux rêve de neige, Virgin se réveille heureux sur le divan, auprès de sa famille.",tap(x,y){if(friends.some(f=>Math.hypot((x-f.x)/.045,(y-f.y)/.035)<1)){Garage.say("Virgin et les trois amis sur la luge sont déjà visibles. Cherche les 13 autres chats cachés dans le décor.");return true}return false}};
+const config={id:'winter',chapter:16,title:"Le rêve de neige",resultTitle:"Un Noël à petites pattes.",image:'assets/winter-manga.png',alt:"Patinoire de Noël devant des immeubles enneigés, Alpes et soleil, Virgin glissant et amis en luge, treize objets de montagne et treize chats cachés.",items,cats,welcome:"Virgin rêve d’une patinoire de Noël. Retrouve 13 objets de montagne et 13 chats cachés. Virgin et les amis sur la luge ne comptent pas.",ending:"Les 13 chats cachés et les objets sont retrouvés. Après ce doux rêve de neige, Virgin se réveille heureux sur le divan, auprès de sa famille.",tap(x,y){if(friends.some(f=>Math.hypot((x-f.x)/.045,(y-f.y)/.035)<1)){Garage.say("Virgin et les trois amis sur la luge sont déjà visibles. Cherche les 13 autres chats cachés dans le décor.");return true}return false}};
 function start(){Garage.start(config)}
 document.getElementById('winter-start').onclick=start;
-return{start,get active(){return Garage.active&&Garage.inspect().chapter===13},inspect:()=>({...Garage.inspect(),friends:friends.map(f=>({...f}))})};
+return{start,get active(){return Garage.active&&Garage.inspect().chapter===16},inspect:()=>({...Garage.inspect(),friends:friends.map(f=>({...f}))})};
 })();

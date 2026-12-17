@@ -28,9 +28,9 @@ const cats=[
 {id:'noel-cat11',name:'Le chat du panier',hint:'Inspecte le grand panier au premier plan.',x:0.396,y:0.768,rx:0.034,ry:0.026},
 {id:'virgin',name:'Virgin',hint:'Virgin se cache dans un carton du premier plan à droite.',x:0.763,y:0.853,rx:0.035,ry:0.024}
 ];
-const config={id:'christmas',chapter:8,title:'Le marché de Noël',image:'assets/christmas-manga.png',alt:'Marché de Noël français en manga, vendeurs et passants en vêtements modernes, douze chats cachés et douze objets français et festifs.',items,cats,welcome:'Bienvenue au marché de Noël ! Retrouve 12 objets et 12 chats, à ton rythme.',ending:'Les 12 chats sont réunis et tous les objets retrouvés. Virgin peut profiter des lumières du marché de Noël.'};
+const config={id:'christmas',chapter:11,title:'Le marché de Noël',image:'assets/christmas-manga.png',alt:'Marché de Noël français en manga, vendeurs et passants en vêtements modernes, douze chats cachés et douze objets français et festifs.',items,cats,welcome:'Bienvenue au marché de Noël ! Retrouve 12 objets et 12 chats, à ton rythme.',ending:'Les 12 chats sont réunis et tous les objets retrouvés. Virgin peut profiter des lumières du marché de Noël.'};
 function start(){Garage.start(config)}
 document.getElementById('christmas-start').onclick=start;
-document.getElementById('garage-next-christmas').onclick=()=>{if(!Garage.inspect().complete||Garage.inspect().chapter!==7)return;if(typeof Adventure!=='undefined')Adventure.advance();else start()};
-return{start,get active(){return Garage.active&&Garage.inspect().chapter===8},inspect:()=>Garage.inspect()};
+document.getElementById('garage-next-christmas').onclick=()=>{if(!Garage.inspect().complete||Garage.inspect().chapter!==10)return;if(typeof Adventure!=='undefined')Adventure.advance();else start()};
+return{start,get active(){return Garage.active&&Garage.inspect().chapter===11},inspect:()=>Garage.inspect()};
 })();
