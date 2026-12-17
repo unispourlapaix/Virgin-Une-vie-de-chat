@@ -135,3 +135,57 @@ reset();function frame(now){let elapsedFrame=Math.max(0,(now-last)/1000),dt=Math
 
 
 
+
+// Touch drags steer from beside Virgin so the player's hand leaves him visible.
+function createArcadeDrag(canvas, isPlaying, getHero, getSize) {
+  let drag = null;
+  let target = null;
+  function clear() {
+    drag = null;
+    target = null;
+  }
+  function position(event) {
+    const rect = canvas.getBoundingClientRect();
+    const {width, height} = getSize();
+    const scale = Math.min(rect.width / width, rect.height / height);
+    if (!(scale > 0)) return null;
+    return {
+      x: (event.clientX - rect.left - (rect.width - width * scale) / 2) / scale,
+      y: (event.clientY - rect.top - (rect.height - height * scale) / 2) / scale,
+      scale, width, height
+    };
+  }
+  canvas.addEventListener('pointerdown', event => {
+    if (!isPlaying() || drag || event.button > 0) return;
+    const point = position(event);
+    if (!point || point.x < 0 || point.x > point.width || point.y < 0 || point.y > point.height) return;
+    let x = 0, y = 0;
+    if (event.pointerType === 'touch') {
+      const hero = getHero();
+      x = hero.x - point.x;
+      y = hero.y - point.y;
+      const gap = 64 / point.scale;
+      if (Math.hypot(x, y) < gap) {
+        y = point.y >= gap ? -gap : gap;
+      }
+    }
+    drag = {id: event.pointerId, x, y};
+    target = {x: point.x + x, y: point.y + y};
+    canvas.setPointerCapture?.(event.pointerId);
+    event.preventDefault();
+  });
+  canvas.addEventListener('pointermove', event => {
+    if (!isPlaying() || drag?.id !== event.pointerId) return;
+    const point = position(event);
+    if (!point) return;
+    target = {x: point.x + drag.x, y: point.y + drag.y};
+    event.preventDefault();
+  });
+  function release(event) {
+    if (drag?.id === event.pointerId) clear();
+  }
+  canvas.addEventListener('pointerup', release);
+  canvas.addEventListener('pointercancel', release);
+  canvas.addEventListener('lostpointercapture', release);
+  return {clear, get target() { return target; }};
+}
