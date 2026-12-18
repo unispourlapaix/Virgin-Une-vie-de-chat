@@ -11,6 +11,7 @@ const NightSearch=(()=>{
       chapter:2,
       title:'Le bistrot de nuit',
       image:'assets/bistro-night.png',
+      ending:'Au calme, Virgin ferme les yeux. Dans son rêve, il entend déjà les voitures.',
       alt:'Un bistrot français au clair de lune.',
       items:[
         region('bell','Sonnette de service','Sur le comptoir.',300,565,45,38),
@@ -32,6 +33,7 @@ const NightSearch=(()=>{
       chapter:4,
       title:'Le camion de déménagement',
       image:'assets/moving-truck-night.png',
+      ending:'Entre les cartons, Virgin se blottit dans une couverture. Il s’endort et rêve de nuages.',
       alt:'La remorque ouverte d’un camion de déménagement dans une rue de nuit.',
       items:[
         region('clock','Réveil rond','Sur la table à gauche.',252,717,29,30),
@@ -53,6 +55,7 @@ const NightSearch=(()=>{
       chapter:6,
       title:'Le jardin du gardien',
       image:'assets/garden-night.png',
+      ending:'Le chien retourne à sa niche. Virgin aperçoit la porte entrouverte d’un vieux garage.',
       alt:'Un jardin privé de ville, de nuit, avec un chien de garde devant sa niche.',
       items:[
         region('can','Arrosoir vert','Près de l’allée.',377,854,60,55),
